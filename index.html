@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101827" />
+    <title>Мой веб-проект — Vite</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Главная">WEB<span>LAB</span></a>
+        <span class="status"><i></i> Проект опубликован</span>
+      </header>
+
+      <main class="hero">
+        <div class="eyebrow">ПРАКТИЧЕСКАЯ РАБОТА · VITE + GITHUB ACTIONS</div>
+        <h1>Добро пожаловать<br /><span>в мой веб-проект!</span></h1>
+        <p class="intro">
+          Это учебный сайт, который автоматически обновляется после отправки
+          изменений в репозиторий GitHub.
+        </p>
+        <div class="actions">
+          <button id="update-button" type="button">Проверить обновление <span>↗</span></button>
+          <span id="message" class="message" aria-live="polite">Сайт готов к работе</span>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">01</div>
+            <h2>Изменения</h2>
+            <p>Редактирую файлы проекта и сохраняю результат.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">02</div>
+            <h2>GitHub Actions</h2>
+            <p>Workflow запускается автоматически после push в main.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h2>Публикация</h2>
+            <p>Новая версия сайта собирается и размещается на GitHub Pages.</p>
+          </article>
+        </div>
+      </main>
+      <footer>Учебный проект · Автоматическое обновление сайта</footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
